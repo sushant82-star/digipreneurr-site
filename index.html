@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>digipreneurr — YouTube channel</title>
+<meta name="description" content="Practical videos on self-improvement, learning strategies, mindfulness, and a growth mindset. Learn. Focus. Grow. Transform.">
+<meta name="theme-color" content="#0b0d17">
+<meta property="og:type" content="website">
+<meta property="og:title" content="digipreneurr — YouTube channel">
+<meta property="og:description" content="Practical videos on self-improvement, learning strategies, mindfulness, and a growth mindset. Learn. Focus. Grow. Transform.">
+<meta property="og:url" content="https://www.youtube.com/@digipreneurr">
+<meta property="og:image" content="https://i.ytimg.com/vi/4HsDphN4-9Q/hqdefault.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="digipreneurr — YouTube channel">
+<meta name="twitter:description" content="Practical videos on self-improvement, learning strategies, mindfulness, and a growth mindset. Learn. Focus. Grow. Transform.">
+<style>
+  :root {
+    --bg: #0b0d17;
+    --bg-soft: #121527;
+    --surface: #171b30;
+    --line: #262c47;
+    --text: #f2f4ff;
+    --muted: #a3acc9;
+    --accent: #ff3b3b;
+    --accent-2: #7c5cff;
+    --radius: 16px;
+    --space-1: 8px;
+    --space-2: 16px;
+    --space-3: 24px;
+    --space-4: 40px;
+    --space-5: 72px;
+    --space-6: 112px;
+    --max: 1080px;
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font);
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3 { line-height: 1.15; letter-spacing: -0.02em; margin: 0; }
+  h1 { font-size: clamp(34px, 6vw, 62px); font-weight: 800; }
+  h2 { font-size: clamp(24px, 3.4vw, 34px); font-weight: 750; }
+  h3 { font-size: 18px; font-weight: 650; }
+  p { margin: 0; }
+  a { color: inherit; }
+  .wrap { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 var(--space-3); }
+  .muted { color: var(--muted); }
+
+  .topbar {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(11, 13, 23, 0.86);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .topbar-inner {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: var(--space-2); padding: 12px 0;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: -0.01em; text-decoration: none; }
+  .brand-mark {
+    width: 30px; height: 30px; border-radius: 9px;
+    display: grid; place-items: center;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    font-size: 13px; font-weight: 800;
+  }
+  .topbar .btn { padding: 9px 16px; font-size: 14px; }
+
+  .btn {
+    display: inline-flex; align-items: center; gap: 9px;
+    padding: 14px 26px; border-radius: 999px;
+    font-weight: 700; font-size: 16px; text-decoration: none;
+    border: 1px solid transparent; transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .btn-primary { background: var(--accent); color: #fff; box-shadow: 0 8px 26px rgba(255, 59, 59, 0.28); }
+  .btn-primary:hover { background: #ff5252; }
+  .btn-ghost { border-color: var(--line); color: var(--text); background: var(--bg-soft); }
+  .btn-ghost:hover { border-color: #3b4468; }
+
+  .hero {
+    position: relative; overflow: hidden;
+    padding: var(--space-6) 0 var(--space-5);
+    background:
+      radial-gradient(900px 420px at 12% -10%, rgba(124, 92, 255, 0.22), transparent 65%),
+      radial-gradient(760px 380px at 92% 0%, rgba(255, 59, 59, 0.18), transparent 62%);
+  }
+  .hero-grid {
+    display: grid; grid-template-columns: 1.15fr 1fr; gap: var(--space-5);
+    align-items: center;
+  }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+    color: #d7d2ff; background: rgba(124, 92, 255, 0.16);
+    border: 1px solid rgba(124, 92, 255, 0.35);
+    padding: 7px 14px; border-radius: 999px; margin-bottom: var(--space-3);
+  }
+  .eyebrow .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+  .hero p.lead { font-size: clamp(17px, 2vw, 20px); color: #c8cfe8; margin-top: var(--space-3); max-width: 34em; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: var(--space-4); }
+  .hero-note { margin-top: var(--space-3); font-size: 14px; color: var(--muted); }
+
+  .hero-media { position: relative; }
+  .hero-media .frame {
+    position: relative; aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden;
+    border: 1px solid var(--line); background: var(--surface);
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.5);
+  }
+  .hero-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .hero-media .frame::after {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(180deg, transparent 45%, rgba(11, 13, 23, 0.7));
+  }
+  .play {
+    position: absolute; z-index: 2; inset: auto auto 18px 18px;
+    display: inline-flex; align-items: center; gap: 10px;
+    font-size: 14px; font-weight: 700; text-decoration: none;
+    background: rgba(11, 13, 23, 0.72); border: 1px solid var(--line);
+    padding: 10px 16px; border-radius: 999px;
+  }
+  .play span.icon {
+    width: 22px; height: 22px; border-radius: 50%; background: var(--accent);
+    display: grid; place-items: center; font-size: 10px; color: #fff;
+  }
+
+  section { padding: var(--space-5) 0; }
+  section.alt { background: var(--bg-soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .section-head { max-width: 42em; margin-bottom: var(--space-4); }
+  .section-head p { margin-top: var(--space-2); color: var(--muted); }
+
+  .about-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: var(--space-5); align-items: start; }
+  .about-copy p + p { margin-top: var(--space-3); }
+  .about-copy .topics + p, .about-copy .topics + .topics { margin-top: var(--space-3); }
+  .topics { display: flex; flex-wrap: wrap; gap: 10px; margin-top: var(--space-4); }
+  .chip {
+    font-size: 14px; font-weight: 600; padding: 8px 14px; border-radius: 999px;
+    background: var(--surface); border: 1px solid var(--line); color: #cfd6ef;
+  }
+  .facts { display: grid; gap: 12px; }
+  .fact {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: var(--space-3);
+  }
+  .fact .label { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+  .fact .value { font-size: 20px; font-weight: 700; margin-top: 4px; }
+  .fact .value a { text-decoration: none; }
+  .fact .value a:hover { color: #cfc7ff; }
+
+  .videos { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-3); }
+  .video-card {
+    display: flex; flex-direction: column; text-decoration: none;
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    overflow: hidden; transition: transform .16s ease, border-color .16s ease, box-shadow .16s ease;
+  }
+  .video-card:hover { transform: translateY(-3px); border-color: #3a4268; box-shadow: 0 16px 36px rgba(0, 0, 0, 0.38); }
+  .thumb { position: relative; aspect-ratio: 16 / 9; background: #0e1120; }
+  .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .thumb::after {
+    content: "\25B6"; position: absolute; right: 12px; bottom: 12px;
+    width: 34px; height: 34px; border-radius: 50%; background: rgba(255, 59, 59, 0.94);
+    color: #fff; font-size: 12px; display: grid; place-items: center;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+  }
+  .video-card .meta { padding: var(--space-2) 18px 20px; }
+  .video-card .meta h3 { font-size: 16px; line-height: 1.4; }
+  .video-card .meta .kicker { margin-top: 8px; font-size: 13px; color: var(--muted); }
+
+  .cta-band {
+    padding: var(--space-5) 0;
+    background:
+      radial-gradient(700px 300px at 20% 0%, rgba(124, 92, 255, 0.2), transparent 65%),
+      radial-gradient(600px 300px at 85% 100%, rgba(255, 59, 59, 0.16), transparent 60%);
+    border-top: 1px solid var(--line);
+  }
+  .cta-inner {
+    display: flex; align-items: center; justify-content: space-between; gap: var(--space-4);
+    flex-wrap: wrap;
+  }
+  .cta-inner h2 { max-width: 22em; }
+  .cta-inner p { color: var(--muted); margin-top: var(--space-2); max-width: 36em; }
+
+  footer { padding: var(--space-4) 0 var(--space-5); border-top: 1px solid var(--line); }
+  .foot-inner { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); flex-wrap: wrap; font-size: 14px; color: var(--muted); }
+  .foot-inner a { color: #cfd6ef; text-decoration: none; }
+  .foot-inner a:hover { text-decoration: underline; }
+
+  @media (max-width: 900px) {
+    .hero-grid, .about-grid { grid-template-columns: 1fr; gap: var(--space-4); }
+    .videos { grid-template-columns: repeat(2, 1fr); }
+    .hero { padding: var(--space-5) 0; }
+  }
+  @media (max-width: 620px) {
+    .videos { grid-template-columns: 1fr; }
+    .topbar .btn { display: none; }
+    .cta-inner .btn { width: 100%; justify-content: center; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="https://www.youtube.com/@digipreneurr">
+      <span class="brand-mark">D</span>
+      <span>digipreneurr</span>
+    </a>
+    <a class="btn btn-primary" href="https://www.youtube.com/@digipreneurr?sub_confirmation=1">Subscribe</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot"></span> YouTube channel</span>
+        <h1>Learn. Focus. Grow. Transform.</h1>
+        <p class="lead">Practical videos on self-improvement, learning strategies, mindfulness, and a growth mindset.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://www.youtube.com/@digipreneurr?sub_confirmation=1">Subscribe on YouTube</a>
+          <a class="btn btn-ghost" href="https://www.youtube.com/@digipreneurr">See all videos</a>
+        </div>
+        <p class="hero-note">New videos on the channel. Watch free, no signup.</p>
+      </div>
+      <div class="hero-media">
+        <div class="frame">
+          <img src="https://i.ytimg.com/vi/4HsDphN4-9Q/hqdefault.jpg" alt="Latest video from digipreneurr" loading="eager">
+          <a class="play" href="https://www.youtube.com/@digipreneurr">
+            <span class="icon">&#9654;</span> Watch the channel
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>What this channel is about</h2>
+        <p>Practical videos on self-improvement, learning, focus, and a growth mindset.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy">
+                    <p>Welcome to Digipreneurr! 🚀</p>
+          <p>At Digipreneurr, we believe that success starts with continuous learning, intentional focus, and a commitment to becoming better every day. This channel is dedicated to helping you unlock your full potential through self-improvement, powerful learning strategies, mindfulness practices, and a growth mindset.</p>
+          <p>Whether you&#x27;re a student, professional, entrepreneur, or lifelong learner, you&#x27;ll find practical insights, motivational content, productivity techniques, and transformative ideas designed to help you stay focused, think positively, and grow consistently.</p>
+          <div class="topics">
+            <span class="chip">📚 Learn smarter</span>
+            <span class="chip">🎯 Build laser-sharp focus</span>
+            <span class="chip">🧘 Practice mindfulness</span>
+            <span class="chip">🌱 Develop a growth mindset</span>
+            <span class="chip">🚀 Become the best version of yourself</span>
+          </div>
+          <p>Join the Digipreneurr community and let&#x27;s learn, grow, and succeed together.</p>
+          <p>Learn. Focus. Grow. Transform.</p>
+          <p>Every video takes one idea and turns it into clear steps you can use the same day. No hype, no long intros, no guesswork.</p>
+          <div class="topics">
+            <span class="chip">Self-improvement</span>
+            <span class="chip">Learning strategies</span>
+            <span class="chip">Mindfulness</span>
+            <span class="chip">Growth mindset</span>
+          </div>
+        </div>
+        <div class="facts">
+          <div class="fact">
+            <div class="label">Channel</div>
+            <div class="value"><a href="https://www.youtube.com/@digipreneurr">youtube.com/@digipreneurr</a></div>
+          </div>
+          
+          <div class="fact">
+            <div class="label">New videos</div>
+            <div class="value">Short videos, one idea at a time</div>
+          </div>
+          <div class="fact">
+            <div class="label">Start here</div>
+            <div class="value"><a href="#videos">Watch a recent video &rarr;</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="videos">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Recent videos</h2>
+        <p>Pick one and watch on YouTube. New uploads appear on the channel first.</p>
+      </div>
+      <div class="videos">
+        <a class="video-card" href="https://www.youtube.com/watch?v=4HsDphN4-9Q" target="_blank" rel="noopener">
+          <div class="thumb"><img src="https://i.ytimg.com/vi/4HsDphN4-9Q/hqdefault.jpg" alt="RESPECT IS EARNED" loading="eager" decoding="async"></div>
+          <div class="meta">
+            <h3>RESPECT IS EARNED</h3>
+            <div class="kicker">Watch on YouTube &rarr;</div>
+          </div>
+        </a>
+        <a class="video-card" href="https://www.youtube.com/watch?v=7C2s9TeWpQ4" target="_blank" rel="noopener">
+          <div class="thumb"><img src="https://i.ytimg.com/vi/7C2s9TeWpQ4/hqdefault.jpg" alt="4 Habits That Make You Think Smarter and Succeed in Life" loading="eager" decoding="async"></div>
+          <div class="meta">
+            <h3>4 Habits That Make You Think Smarter and Succeed in Life</h3>
+            <div class="kicker">Watch on YouTube &rarr;</div>
+          </div>
+        </a>
+        <a class="video-card" href="https://www.youtube.com/watch?v=O1Zw6B6t-ik" target="_blank" rel="noopener">
+          <div class="thumb"><img src="https://i.ytimg.com/vi/O1Zw6B6t-ik/hqdefault.jpg" alt="10 RULES OF SELF DISCIPLINE" loading="eager" decoding="async"></div>
+          <div class="meta">
+            <h3>10 RULES OF SELF DISCIPLINE</h3>
+            <div class="kicker">Watch on YouTube &rarr;</div>
+          </div>
+        </a>
+        <a class="video-card" href="https://www.youtube.com/watch?v=LFs_tySw31o" target="_blank" rel="noopener">
+          <div class="thumb"><img src="https://i.ytimg.com/vi/LFs_tySw31o/hqdefault.jpg" alt="5 Lessons from Krishna to Overcome Overthinking and Find Inner Peace" loading="eager" decoding="async"></div>
+          <div class="meta">
+            <h3>5 Lessons from Krishna to Overcome Overthinking and Find Inner Peace</h3>
+            <div class="kicker">Watch on YouTube &rarr;</div>
+          </div>
+        </a>
+        <a class="video-card" href="https://www.youtube.com/watch?v=c5S1B1cEXIs" target="_blank" rel="noopener">
+          <div class="thumb"><img src="https://i.ytimg.com/vi/c5S1B1cEXIs/hqdefault.jpg" alt="MASTER YOUR EMOTIONS MASTER YOUR LIFE" loading="eager" decoding="async"></div>
+          <div class="meta">
+            <h3>MASTER YOUR EMOTIONS MASTER YOUR LIFE</h3>
+            <div class="kicker">Watch on YouTube &rarr;</div>
+          </div>
+        </a>
+        <a class="video-card" href="https://www.youtube.com/watch?v=wduR-TA57sI" target="_blank" rel="noopener">
+          <div class="thumb"><img src="https://i.ytimg.com/vi/wduR-TA57sI/hqdefault.jpg" alt="TODAYS TOP 5 LIFE LESSONS" loading="eager" decoding="async"></div>
+          <div class="meta">
+            <h3>TODAYS TOP 5 LIFE LESSONS</h3>
+            <div class="kicker">Watch on YouTube &rarr;</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap cta-inner">
+      <div>
+        <h2>Get the next video as soon as it drops.</h2>
+        <p>A subscription costs nothing and puts every new video in your feed. Share the channel with one person who wants to grow.</p>
+      </div>
+      <a class="btn btn-primary" href="https://www.youtube.com/@digipreneurr?sub_confirmation=1">Subscribe now</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-inner">
+    <span>&copy; <span id="year">2026</span> digipreneurr</span>
+    <span><a href="https://www.youtube.com/@digipreneurr">YouTube channel</a> &middot; <a href="#about">About</a> &middot; <a href="#videos">Videos</a></span>
+  </div>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
